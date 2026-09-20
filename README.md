@@ -65,10 +65,8 @@ const johary = {
 
 - 🔭 Je développe actuellement des applications web full JavaScript et des APIs REST/GraphQL
 - 🌱 J'approfondis **React Native**, **GraphQL** et l'**architecture cloud**
-- 🎨 Double casquette : développeur le jour, photographe & graphiste le reste du temps
 - 🤝 Ouvert aux collaborations open-source et aux missions freelance
 - 📫 Contact direct : **andrianmanantena@gmail.com**
-- ⚡ Fun fact : je prototype souvent dans Figma avant d'écrire la première ligne de code
 
 ---
 
@@ -77,8 +75,6 @@ const johary = {
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 ## 🎓 Mon parcours
-
-> 💡 *Remplacez les années, écoles et entreprises ci-dessous par vos informations exactes.*
 
 ### Formation
 
