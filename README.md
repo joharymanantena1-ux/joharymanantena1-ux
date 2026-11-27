@@ -1,6 +1,7 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:4A90E2&height=210&section=header&text=Johary%20Manantena&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20UI%2FUX%20%C2%B7%20IA%20%C2%B7%20Big%20Data&descAlignY=58&descSize=17" alt="Johary Manantena" />
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:4A90E2&height=210&section=header&animation=fadeIn&text=Johary%20Manantena&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20UI%2FUX%20%C2%B7%20IA%20%C2%B7%20Big%20Data&descAlignY=58&descSize=17" alt="Johary Manantena" />
+<img src="./assets/mg-flag.svg" width="84" alt="Drapeau de Madagascar" />
+<br/><br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=4A90E2&center=true&vCenter=true&width=640&lines=Je+construis+des+interfaces+qui+ont+du+sens.;Fullstack+JavaScript+%26+PHP.;En+MSc+IA+%26+Big+Data.;Antananarivo%2C+Madagascar." alt="Je construis des interfaces qui ont du sens." />
 <br/><br/>
 <a href="mailto:andrianmanantena@gmail.com"><img src="https://img.shields.io/badge/Email-andrianmanantena%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=4A90E2" alt="Email" /></a>
@@ -10,6 +11,7 @@
 <img src="https://img.shields.io/badge/Disponible-stage%20%C2%B7%20freelance-4A90E2?style=flat-square" alt="Disponible" />
 </div>
 <br/>
+<div align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></div>
 <h2>Moi</h2>
 <p>J'ai commencé par le graphisme, puis j'ai voulu que mes maquettes prennent vie. Depuis, je n'ai plus lâché le code.</p>
 <p>Ce qui me fait avancer, c'est la tech elle-même : comprendre comment ça marche, puis le refaire en mieux. Je conçois des applications de la maquette Figma jusqu'à la mise en production, et je m'oriente maintenant vers l'IA et la donnée.</p>
@@ -22,6 +24,11 @@
 <tr><td><b>En cours</b></td><td><code>IA</code> <code>Big Data</code> <code>React Native</code> <code>GraphQL</code></td></tr>
 </table>
 <br/>
+<div align="center">
+<img src="./assets/terminal.svg" width="640" alt="Terminal : git commit puis git push" />
+</div>
+<br/>
+<div align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></div>
 <h2>Parcours</h2>
 <table>
 <tr><th align="left">Formation</th><th align="left">Diplôme</th><th align="left">École</th></tr>
@@ -43,6 +50,7 @@
 <tr><td><code>2026</code></td><td><b>Licence obtenue · MSc IA &amp; Big Data à l'ESTIA</b></td></tr>
 </table>
 <br/>
+<div align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></div>
 <h2>Stack</h2>
 <div align="center">
 <br/>
@@ -72,6 +80,7 @@
 <br/><br/>
 </div>
 <br/>
+<div align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></div>
 <h2>Activité</h2>
 <div align="center">
 <br/>
@@ -82,6 +91,7 @@
 <img src="https://raw.githubusercontent.com/joharymanantena1-ux/joharymanantena1-ux/output/github-snake-dark.svg" alt="Graphe de contributions" />
 </div>
 <br/>
+<div align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></div>
 <h2>Ma façon de travailler</h2>
 <div align="center">
 <br/>
@@ -90,6 +100,7 @@
 Comprendre avant de coder. Maquetter avant de construire. Livrer petit, souvent.
 <br/><br/>
 </div>
+<div align="center"><img src="./assets/divider.svg" width="100%" height="6" alt="" /></div>
 <h2>Me contacter</h2>
 <div align="center">
 <br/>
