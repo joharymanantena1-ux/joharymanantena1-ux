@@ -1,161 +1,102 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1B2A49,100:4A90E2&height=210&section=header&text=Johary%20Manantena&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20UI%2FUX%20%C2%B7%20IA%20%26%20Big%20Data&descAlignY=58&descSize=17" alt="Johary Manantena" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:4A90E2&height=210&section=header&text=Johary%20Manantena&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20UI%2FUX%20%C2%B7%20IA%20%26%20Big%20Data&descAlignY=58&descSize=17" alt="Johary Manantena" />
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=4A90E2&center=true&vCenter=true&width=640&lines=Je+construis+des+interfaces+qui+ont+du+sens.;Fullstack+JavaScript+%26+PHP.;Aujourd'hui+en+MSc+IA+%26+Big+Data.;Antananarivo%2C+Madagascar." alt="Je construis des interfaces qui ont du sens." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=4A90E2&center=true&vCenter=true&width=640&lines=Je+construis+des+interfaces+qui+ont+du+sens.;Fullstack+JavaScript+%26+PHP.;En+MSc+IA+%26+Big+Data.;Antananarivo%2C+Madagascar." alt="Je construis des interfaces qui ont du sens." />
 <br/><br/>
- 
 <a href="mailto:andrianmanantena@gmail.com"><img src="https://img.shields.io/badge/Email-andrianmanantena%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=4A90E2" alt="Email" /></a>
 &nbsp;
 <a href="https://github.com/joharymanantena1-ux?tab=repositories"><img src="https://img.shields.io/badge/GitHub-mes%20d%C3%A9p%C3%B4ts-0D1117?style=flat-square&logo=github&logoColor=4A90E2" alt="Mes dépôts" /></a>
 &nbsp;
 <img src="https://img.shields.io/badge/Disponible-stage%20%C2%B7%20freelance-4A90E2?style=flat-square" alt="Disponible" />
- 
 </div>
 <br/>
-## Moi
- 
-J'ai commencé par le graphisme, puis j'ai voulu que mes maquettes prennent vie. Depuis, je n'ai plus lâché le code.
- 
-Ce qui me fait avancer, c'est la tech elle-même : comprendre comment ça marche, puis le refaire en mieux. Je conçois des applications de la maquette Figma jusqu'à la mise en production, et je m'oriente maintenant vers l'IA et la donnée.
- 
+<h2>Moi</h2>
+<p>J'ai commencé par le graphisme, puis j'ai voulu que mes maquettes prennent vie. Depuis, je n'ai plus lâché le code.</p>
+<p>Ce qui me fait avancer, c'est la tech elle-même : comprendre comment ça marche, puis le refaire en mieux. Je conçois des applications de la maquette Figma jusqu'à la mise en production, et je m'oriente maintenant vers l'IA et la donnée.</p>
+<table>
+<tr><td><b>Ville</b></td><td>Antananarivo, Madagascar</td></tr>
+<tr><td><b>Métier</b></td><td>Développeur fullstack &amp; UI/UX</td></tr>
+<tr><td><b>Études</b></td><td>MSc IA &amp; Big Data — ESTIA</td></tr>
+<tr><td><b>Langues</b></td><td>Malagasy · Français · English</td></tr>
+<tr><td><b>Stack</b></td><td><code>React</code> <code>Next.js</code> <code>Node.js</code> <code>Laravel</code> <code>PostgreSQL</code></td></tr>
+<tr><td><b>En cours</b></td><td><code>IA</code> <code>Big Data</code> <code>React Native</code> <code>GraphQL</code></td></tr>
+</table>
 <br/>
-```javascript
-const johary = {
-  ville:    "Antananarivo, Madagascar",
-  metier:   "Développeur fullstack & UI/UX",
-  etudes:   "MSc IA & Big Data — ESTIA",
-  langues:  ["Malagasy", "Français", "English"],
-  stack:    ["React", "Next.js", "Node.js", "Laravel", "PostgreSQL"],
-  enCours:  ["IA", "Big Data", "React Native", "GraphQL"],
-};
-```
- 
+<h2>Parcours</h2>
+<table>
+<tr><th align="left">Formation</th><th align="left">Diplôme</th><th align="left">École</th></tr>
+<tr><td><code>En cours</code></td><td><b>Master MSc — IA &amp; Big Data</b></td><td>ESTIA</td></tr>
+<tr><td><code>Obtenue</code></td><td><b>Licence BSc — Sciences Informatiques</b></td><td>IT University, Antananarivo</td></tr>
+</table>
+<table>
+<tr><th align="left">Expérience</th><th align="left">Rôle</th><th align="left">Travail</th></tr>
+<tr><td><code>Stage</code></td><td><b>Konecta Madagascar</b></td><td>Développement TypeScript</td></tr>
+<tr><td><code>Depuis 2023</code></td><td><b>Développeur freelance</b></td><td>Sites, e-commerce, dashboards React + Node.js</td></tr>
+<tr><td><code>Depuis 2021</code></td><td><b>Graphiste &amp; UI designer</b></td><td>Identité visuelle, design systems, Figma</td></tr>
+</table>
+<table>
+<tr><td><code>2021</code></td><td>HTML, CSS, graphisme</td></tr>
+<tr><td><code>2022</code></td><td>JavaScript, PHP, premiers clients</td></tr>
+<tr><td><code>2023</code></td><td>IT University · React, Node.js</td></tr>
+<tr><td><code>2024</code></td><td>Laravel, Django, bases de données</td></tr>
+<tr><td><code>2025</code></td><td>Docker, CI/CD, cloud</td></tr>
+<tr><td><code>2026</code></td><td><b>Licence obtenue · MSc IA &amp; Big Data à l'ESTIA</b></td></tr>
+</table>
 <br/>
-## Parcours
- 
-| | Diplôme | École |
-|:---|:---|:---|
-| `En cours` | **Master MSc — IA & Big Data** | ESTIA |
-| `Obtenue` | **Licence BSc — Sciences Informatiques** | IT University, Antananarivo |
- 
-<br/>
-| | Expérience | |
-|:---|:---|:---|
-| `Stage` | **Konecta Madagascar** | Développement TypeScript |
-| `Depuis 2023` | **Développeur freelance** | Sites, e-commerce, dashboards React + Node.js |
-| `Depuis 2021` | **Graphiste & UI designer** | Identité visuelle, design systems, Figma |
- 
-<br/>
-```text
-2021 ── HTML, CSS, graphisme
-2022 ── JavaScript, PHP, premiers clients
-2023 ── IT University · React, Node.js
-2024 ── Laravel, Django, bases de données
-2025 ── Docker, CI/CD, cloud
-2026 ── Licence obtenue · MSc IA & Big Data à l'ESTIA
-```
- 
-<br/>
-## Stack
- 
+<h2>Stack</h2>
 <div align="center">
 <br/>
 <sub><b>LANGAGES</b></sub>
- 
 <br/><br/>
- 
 <img src="https://skillicons.dev/icons?i=js,ts,php,python,java,html,css" alt="JavaScript, TypeScript, PHP, Python, Java, HTML, CSS" />
 <br/><br/><br/>
- 
 <sub><b>FRONTEND</b></sub>
- 
 <br/><br/>
- 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,sass,redux" alt="React, Next.js, Vue, Tailwind, Sass, Redux" />
 <br/><br/><br/>
- 
 <sub><b>BACKEND</b></sub>
- 
 <br/><br/>
- 
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django,graphql" alt="Node.js, Express, NestJS, Laravel, Django, GraphQL" />
 <br/><br/><br/>
- 
 <sub><b>BASES DE DONNÉES</b></sub>
- 
 <br/><br/>
- 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,supabase" alt="PostgreSQL, MySQL, MongoDB, Redis, Firebase, Supabase" />
 <br/><br/><br/>
- 
 <sub><b>DEVOPS</b></sub>
- 
 <br/><br/>
- 
 <img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,aws,vercel" alt="Docker, Git, GitHub, Linux, Nginx, AWS, Vercel" />
 <br/><br/><br/>
- 
 <sub><b>DESIGN</b></sub>
- 
 <br/><br/>
- 
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd" alt="Figma, Photoshop, Illustrator, XD" />
 <br/><br/>
- 
 </div>
 <br/>
-## Activité
- 
+<h2>Activité</h2>
 <div align="center">
 <br/>
 <img height="165" src="./profile/stats.svg" alt="Statistiques GitHub" />
 &nbsp;&nbsp;
 <img height="165" src="./profile/top-langs.svg" alt="Langages les plus utilisés" />
 <br/><br/><br/>
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joharymanantena1-ux/joharymanantena1-ux/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joharymanantena1-ux/joharymanantena1-ux/output/github-snake.svg" />
-  <img alt="Graphe de contributions" src="https://raw.githubusercontent.com/joharymanantena1-ux/joharymanantena1-ux/output/github-snake.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/joharymanantena1-ux/joharymanantena1-ux/output/github-snake-dark.svg" alt="Graphe de contributions" />
 </div>
 <br/>
-## Ma façon de travailler
- 
-```mermaid
-flowchart LR
-    A[Comprendre] --> B[Maquetter]
-    B --> C[Architecturer]
-    C --> D[Développer]
-    D --> E[Tester]
-    E --> F[Déployer]
-    F --> G[Écouter]
-    G --> D
-```
- 
+<h2>Ma façon de travailler</h2>
 <div align="center">
-Comprendre avant de coder. Maquetter avant de construire. Livrer petit, souvent.
- 
-</div>
 <br/>
-## Me contacter
- 
+<code>Comprendre</code> → <code>Maquetter</code> → <code>Architecturer</code> → <code>Développer</code> → <code>Tester</code> → <code>Déployer</code> → <code>Écouter</code>
+<br/><br/>
+Comprendre avant de coder. Maquetter avant de construire. Livrer petit, souvent.
+<br/><br/>
+</div>
+<h2>Me contacter</h2>
 <div align="center">
 <br/>
 Un projet, un stage, une question ? Écrivez-moi.
- 
-<br/>
-<a href="mailto:andrianmanantena@gmail.com?subject=Prise%20de%20contact%20depuis%20GitHub"><img src="https://img.shields.io/badge/andrianmanantena%40gmail.com-4A90E2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
- 
-<!-- À réactiver avec tes vraies adresses :
-&nbsp;
-<a href="https://www.linkedin.com/in/TON-PROFIL/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=4A90E2" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://www.behance.net/TON-PROFIL"><img src="https://img.shields.io/badge/Behance-0D1117?style=for-the-badge&logo=behance&logoColor=4A90E2" alt="Behance" /></a>
--->
- 
 <br/><br/>
- 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:1B2A49,100:0D1117&height=110&section=footer" alt="" />
+<a href="mailto:andrianmanantena@gmail.com?subject=Prise%20de%20contact%20depuis%20GitHub"><img src="https://img.shields.io/badge/andrianmanantena%40gmail.com-4A90E2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<br/><br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,100:0D1117&height=110&section=footer" alt="" />
 </div>
  
