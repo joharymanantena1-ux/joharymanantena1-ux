@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:4A90E2&height=210&section=header&animation=twinkling&text=Johary%20Manantena&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20UI%2FUX%20%C2%B7%20IA%20%C2%B7%20Big%20Data&descAlignY=58&descSize=17" alt="Johary Manantena" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:4A90E2&height=210&section=header&animation=twinkling&text=Johary%20Manantena&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20%C2%B7%20%2F%20%C2%B7%20IA%20%C2%B7%20Big%20Data&descAlignY=58&descSize=17" alt="Johary Manantena" />
 <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzDpIJbcZr2t8eW9zpCdpWXBc7-S-4iCtlitDOE-lVI1hue2q_biNxnXSpDfyfBjqX1Smm2liNMM_AqBW5eei2IfyxbQRYgCguJm_SV0lbc7EefZCRe1X1UVofg72aC5271c6OHZYvbA/s0-e90-rw/Flag_of_Madagascar.gif" width="110" alt="Drapeau de Madagascar" />
 <br/><br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=4A90E2&center=true&vCenter=true&width=640&lines=Tonga+soa+!+Bienvenue+sur+mon+profil.;Je+construis+des+interfaces+qui+ont+du+sens.;Fullstack+JavaScript+%26+PHP.;En+MSc+IA+%26+Big+Data.;Antananarivo%2C+Madagascar." alt="Je construis des interfaces qui ont du sens." />
